@@ -18,9 +18,10 @@ This repository contains the implementation of a generative audio framework desi
 * **VRAM Constraints:** Managed `CUDA Out of Memory` errors by implementing **Gradient Accumulation** (factor of 8) to simulate larger batch sizes (16) on a single 16GB GPU (Kaggle T4/P100).
 * **Training Stability:** Mitigated `NaN` loss spikes and exploding gradients by implementing **Global Gradient Norm Clipping** and utilizing **Exponential Moving Average (EMA)** for smoother, more natural audio synthesis.
 * **Evaluation & Metrics:** * Validated performance using **FAD (0.9136)** and **KAD (0.9488)**.
-    * Conducted **Zero-shot species identification** tests using the BirdNET-Analyzer, achieving up to 60% confidence on synthetic samples.
+    * Conducted **Zero-shot species identification** tests using the BirdNET-Analyzer.
 
----
+---<img width="720" height="494" alt="image" src="https://github.com/user-attachments/assets/b8662e18-52d4-4725-86d0-13c888b2c4f7" />
+
 
 ## 📊 Dataset & Pipeline
 

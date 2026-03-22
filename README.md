@@ -21,18 +21,22 @@ This repository contains the implementation of a generative audio framework desi
     * Conducted **Zero-shot species identification** tests using the BirdNET-Analyzer.
 
 ---
- ** CLAP embeddings correlation ** :
+## ** CLAP embeddings correlation ** :
  <img width="720" height="494" alt="image" src="https://github.com/user-attachments/assets/da189cc4-c5a5-4dc5-8776-97d050d0b71f" />
- 
-  ** FAD score ** :
+
+---
+## ** FAD score ** :
   <img width="940" height="486" alt="image" src="https://github.com/user-attachments/assets/0948f207-1b11-41bf-91dd-fdb9e010c963" />
 
- ** KAD score ** :
+---
+##  ** KAD score ** :
  <img width="940" height="581" alt="image" src="https://github.com/user-attachments/assets/7effd4db-046a-4a99-97a5-5b1dda115a54" />
 
- ** BirdNET Analyzer score ** :
+---
+## ** BirdNET Analyzer score ** :
 <img width="868" height="434" alt="image" src="https://github.com/user-attachments/assets/1700873a-7784-40a1-a911-50885020efcd" />
 
+---
  
 ## 📊 Dataset & Pipeline
 

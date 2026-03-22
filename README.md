@@ -20,9 +20,20 @@ This repository contains the implementation of a generative audio framework desi
 * **Evaluation & Metrics:** * Validated performance using **FAD (0.9136)** and **KAD (0.9488)**.
     * Conducted **Zero-shot species identification** tests using the BirdNET-Analyzer.
 
----<img width="720" height="494" alt="image" src="https://github.com/user-attachments/assets/b8662e18-52d4-4725-86d0-13c888b2c4f7" />
+---
+ ** CLAP embeddings correlation ** :
+ <img width="720" height="494" alt="image" src="https://github.com/user-attachments/assets/da189cc4-c5a5-4dc5-8776-97d050d0b71f" />
+ 
+  ** FAD score ** :
+  <img width="940" height="486" alt="image" src="https://github.com/user-attachments/assets/0948f207-1b11-41bf-91dd-fdb9e010c963" />
 
+ ** KAD score ** :
+ <img width="940" height="581" alt="image" src="https://github.com/user-attachments/assets/7effd4db-046a-4a99-97a5-5b1dda115a54" />
 
+ ** BirdNET Analyzer score ** :
+<img width="868" height="434" alt="image" src="https://github.com/user-attachments/assets/1700873a-7784-40a1-a911-50885020efcd" />
+
+ 
 ## 📊 Dataset & Pipeline
 
 * **Source:** Curated from **Xeno-canto** and **Cornell Lab of Ornithology**.

@@ -47,7 +47,7 @@ This repository contains the implementation of a generative audio framework desi
 
 ---
 
-## 🛠️ Gnerated Samples
+## 🦜 Gnerated Samples
 
 [Drive link](https://drive.google.com/drive/folders/1qA0hq85jyT8hduMtdsT3lJDmu0JR78FH?usp=drive_link)
 

@@ -47,6 +47,12 @@ This repository contains the implementation of a generative audio framework desi
 
 ---
 
+## 🛠️ Gnerated Samples
+
+[Drive link](https://drive.google.com/drive/folders/1qA0hq85jyT8hduMtdsT3lJDmu0JR78FH?usp=drive_link)
+
+---
+
 ## 📈 Future Work
 * Implementing **DDIM Sampling** for faster inference (50-100 steps).
 * Expanding conditioning to include specific **Call Types** (Song, Alarm, Flight) and geographical dialects.
